@@ -50,7 +50,7 @@ SQL (optional) – Data querying (if applicable)
 
 📸 Dashboard Preview
 
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](Dashboard.png)
 
 🚀 Business Impact
 
